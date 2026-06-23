@@ -1,0 +1,7 @@
+pandas
+gradio
+openpyxl
+pytz
+qrcode
+Pillow
+reportlab
